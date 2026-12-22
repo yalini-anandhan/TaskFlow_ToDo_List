@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A simple, responsive to-do list with LocalStorage.">
+<title>TaskFlow — Your day, in focus</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="#">taskflow<span>.</span></a><span class="top-note">MAKE SPACE FOR WHAT MATTERS</span></header>
+<main class="layout">
+<section class="intro"><p class="eyebrow">YOUR PERSONAL SPACE</p><h1>A little progress<br><em>goes a long way.</em></h1><p class="sub">Keep your thoughts organized and make today count, one task at a time.</p></section>
+<section class="app" aria-label="To-do list">
+<div class="app-head"><div><p class="eyebrow">MY TASKS</p><h2>Today <span id="dateLabel"></span></h2></div><div class="summary"><strong id="remaining">0</strong><small>left to do</small></div></div>
+<form id="taskForm" class="add-form"><label class="sr-only" for="taskInput">Add a new task</label><input id="taskInput" maxlength="120" placeholder="What needs to get done?" autocomplete="off" required><button type="submit" aria-label="Add task">＋</button></form>
+<div class="toolbar"><div class="filters" role="group" aria-label="Filter tasks"><button type="button" class="filter active" data-filter="all">All <span id="allCount">0</span></button><button type="button" class="filter" data-filter="active">Active <span id="activeCount">0</span></button><button type="button" class="filter" data-filter="completed">Completed <span id="completedCount">0</span></button></div><button type="button" class="clear-done" id="clearCompleted">Clear completed</button></div>
+<ul id="taskList" class="task-list" aria-live="polite"></ul>
+<div class="empty" id="empty"><div class="empty-icon">✳</div><h3>Nothing on your list yet.</h3><p>Add a task above and get started.</p></div>
+<div class="app-foot"><span><i></i> Saved automatically on this device</span><span id="progressText">0% complete</span></div>
+</section>
+</main>
+<footer><span>TASKFLOW<span class="brand-dot">.</span></span><span>One step at a time.</span></footer>
+<script src="script.js"></script>
+</body></html>
